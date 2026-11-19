@@ -55,6 +55,11 @@
       "description": "Developed an end-to-end deep learning and backtesting pipeline for US equity return forecasting across 50 stocks from 2005–2025. Built and compared feedforward neural networks, LSTM sequence models, linear regression, and ResNet-18 chart-image models using PyTorch, Scikit-learn, Pandas, and time-series walk-forward validation with strict leakage controls. Engineered technical and market features including returns, implemented reproducible chronological preprocessing, scaling, checkpointing, and inference workflows. Evaluated models using Sharpe ratio, drawdown, turnover, and transaction-cost-adjusted portfolio performance, with the selected feedforward model achieving 52.08% directional accuracy and a 1.17 net Sharpe ratio. Built a realistic backtesting framework with SPY and equal-weight benchmarks, cost sensitivity analysis, and monitoring.",
       "git_url": "/ml_2",
       "name": "Stock Market Deep Learning System"
+    },
+    {
+      "description": "Developed a conversational RAG application for Canadian bank filing research using Python, Streamlit, ChromaDB, Sentence Transformers, and OpenAI APIs. Indexed 44 filings as 10,196 searchable chunks, combining keyword and vector retrieval with bank and fiscal-year filters. Implemented conversation state, clarification handling, cited answers, and evidence validation for follow-up questions and bank comparisons. Tracked experiments in MLflow and evaluated three configurations across 90 judged answers. Deployed the application on Streamlit Community Cloud and reduced estimated API cost by 89% through model routing, focused evidence review, and caching.",
+      "git_url": "/ml_3",
+      "name": "Canadian Bank Filing Research Assistant"
     }
   ],
   "name": "Yash Mehrotra",

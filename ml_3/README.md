@@ -30,7 +30,8 @@ Choose structured MMR, basic retrieval or the tool-calling agent. Source
 passages, original filing links, resolved scope and public tool traces are
 available for inspection. Citation identity checks do not establish claim truth.
 Conversation state advances only after a successful request. On clarification,
-restate the full question including bank and year. Use New conversation to clear
+reply with the bank name to complete a pending bank clarification, or ask a new
+complete question. Use New conversation to clear
 the discussion. Live answers use fresh filing retrieval; previous assistant
 answers are never treated as financial evidence.
 

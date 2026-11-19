@@ -29,7 +29,7 @@ if 'conversation' not in st.session_state:
     st.session_state.conversation = ConversationState()
     st.session_state.messages = []
 with st.sidebar:
-    st.header('Research settings')
+    st.header('Settings')
     if not os.getenv('OPENAI_API_KEY'):
         st.info('Add OPENAI_API_KEY to the project .env for generated answers. Local evidence search does not need it.')
     mode = st.selectbox('Workflow', ['Structured MMR', 'Basic top-k', 'Agent'])
