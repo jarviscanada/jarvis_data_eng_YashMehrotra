@@ -106,9 +106,6 @@ others:
   - title: "Certificates"
     #list of items
     bullets:
+      - "Databricks Certified Machine Learning Engineer Associate (2026)"
       - "Databricks Certified Data Engineer Associate (2026)"
       - "Coursera|Stanford Machine Learning (2020)"
-  - title: "Activities/Hobbies"
-    bullets:
-      - "Reading sci-fi/fantasy books"
-      - "Writing videogame mods"
