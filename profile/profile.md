@@ -49,7 +49,6 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_YashMehrot
 
 
 ## Miscellaneous
+- Databricks Certified Machine Learning Engineer Associate (2026)
 - Databricks Certified Data Engineer Associate (2026)
 - Coursera|Stanford Machine Learning (2020)
-- Reading sci-fi/fantasy books
-- Writing videogame mods
